@@ -1,0 +1,114 @@
+# Organización principal
+dn: dc=medicalia,dc=org
+objectClass: top
+objectClass: dcObject
+objectClass: organization
+ou: Medicalia
+dc: medicalia
+
+# Unidad organizativa del departamento de programación
+dn: ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: organizationalUnit
+ou: Programacion
+
+# Manager del departamento de programación
+dn: cn=Sergio Lopez,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: Sergio Lopez
+sn: Lopez
+title: Manager Programación
+
+# Proyecto Donaciones
+dn: ou=Donaciones,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: organizationalUnit
+ou: Donaciones
+
+# Jefa Proyecto Donaciones
+dn: cn=Irene Maldonado,ou=Donaciones,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: Irene Maldonado
+sn: Maldonado
+title: Jefa Proyecto Donaciones
+
+# Miembros Proyecto Donaciones
+dn: cn=Joaquim Ferrer,ou=Donaciones,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: Joaquim Ferrer
+sn: Ferrer
+
+dn: cn=Marcos Capillas,ou=Donaciones,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: Marcos Capillas
+sn: Capillas
+
+# Proyecto Compras
+dn: ou=Compras,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: organizationalUnit
+ou: Compras
+
+# Jefe Proyecto Compras
+dn: cn=Raul Sanchez,ou=Compras,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: Raul Sanchez
+sn: Sanchez
+title: Jefe Proyecto Compras
+
+# Miembro Proyecto Compras
+dn: cn=Marina Crespo,ou=Compras,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: Marina Crespo
+sn: Crespo
+
+# Proyecto Expansión
+dn: ou=Expansion,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: organizationalUnit
+ou: Expansion
+
+# Jefa Proyecto Expansión
+dn: cn=Matilde Gordo,ou=Expansion,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: Matilde Gordo
+sn: Gordo
+title: Jefa Proyecto Expansión
+
+# Miembros Proyecto Expansión
+dn: cn=Ruben Suescun,ou=Expansion,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: Ruben Suescun
+sn: Suescun
+
+dn: cn=Marta Tortajada,ou=Expansion,ou=Programacion,dc=medicalia,dc=org
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: Marta Tortajada
+sn: Tortajada
